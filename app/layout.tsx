@@ -78,7 +78,7 @@ gtag('config', 'G-WBD4W4V9LQ');`,
               <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
                 <Link
                   href="/"
-                  className="text-[11px] font-bold tracking-[0.28em] sm:text-xs text-white hover:text-teal-soft transition-colors"
+                  className="text-[11px] font-bold tracking-[0.28em] sm:text-xs text-white hover:text-white hover:underline transition-colors"
                   aria-label="ChiropractorDirectories.com – go to homepage"
                 >
                   ChiropractorDirectories.com
@@ -86,19 +86,19 @@ gtag('config', 'G-WBD4W4V9LQ');`,
                 <nav className="flex flex-wrap items-center gap-x-4 gap-y-2" aria-label="Main navigation">
                   <Link
                     href="/"
-                    className="text-xs font-medium text-white/90 hover:text-teal-soft transition-colors"
+                    className="text-xs font-medium text-white/90 hover:text-white hover:underline transition-colors"
                   >
                     USA
                   </Link>
                   <Link
                     href="/canada"
-                    className="text-xs font-medium text-white/90 hover:text-teal-soft transition-colors"
+                    className="text-xs font-medium text-white/90 hover:text-white hover:underline transition-colors"
                   >
                     Canada
                   </Link>
                   <Link
                     href="/contact"
-                    className="text-xs font-medium text-white/90 hover:text-teal-soft transition-colors"
+                    className="text-xs font-medium text-white/90 hover:text-white hover:underline transition-colors"
                   >
                     Contact
                   </Link>
